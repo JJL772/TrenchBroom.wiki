@@ -1,4 +1,4 @@
-## Map Loading
+## Map IO
 * `doLoadMap` will load a new map. It's a part of the `Game` interface, implemented by `GameImpl` in `Model/GameImpl.cpp`
 * `doNewMap` and `doExportMap` are in that file too.
 * `StandardMapParser` is able to load all of the map formats supported in TrenchBroom

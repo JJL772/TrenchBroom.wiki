@@ -1,1 +1,1 @@
-Welcome to the TrenchBroom wiki!
+This is a custom fork of TrenchBroom
